@@ -163,6 +163,6 @@ CORS_ALLOWED_ORIGINS = [
 
 REST_FRAMEWORK = {
     'DEFAULT_THROTTLE_RATES': {
-        'planner': '2/minute',
+        'planner': '5/minute',
     }
 }
